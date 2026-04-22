@@ -1,0 +1,317 @@
+$date
+	Tue Apr 21 17:43:49 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module cpu_tb $end
+$var wire 8 ! pc [7:0] $end
+$var wire 8 " instruction [7:0] $end
+$var wire 4 # answer [3:0] $end
+$var reg 1 $ clk $end
+$var reg 1 % reset $end
+$scope module dut $end
+$var wire 1 $ clk $end
+$var wire 1 % reset $end
+$var wire 8 & pc [7:0] $end
+$var wire 8 ' next_pc [7:0] $end
+$var wire 8 ( instruction [7:0] $end
+$var wire 4 ) answer [3:0] $end
+$scope module dp $end
+$var wire 4 * answer [3:0] $end
+$var wire 1 $ clk $end
+$var wire 1 + write_enable $end
+$var wire 2 , writeReg [1:0] $end
+$var wire 2 - readB [1:0] $end
+$var wire 2 . readA [1:0] $end
+$var wire 4 / outB [3:0] $end
+$var wire 4 0 outA [3:0] $end
+$var wire 2 1 opcode [1:0] $end
+$var wire 8 2 instruction [7:0] $end
+$var wire 4 3 alu_out [3:0] $end
+$var wire 2 4 ALU_op [1:0] $end
+$scope module cu $end
+$var wire 2 5 opcode [1:0] $end
+$var reg 2 6 ALU_op [1:0] $end
+$var reg 1 + write_enable $end
+$upscope $end
+$scope module my_alu $end
+$var wire 2 7 op [1:0] $end
+$var wire 4 8 b [3:0] $end
+$var wire 4 9 a [3:0] $end
+$var reg 4 : answer [3:0] $end
+$upscope $end
+$scope module rf $end
+$var wire 1 $ clk $end
+$var wire 4 ; outA [3:0] $end
+$var wire 4 < outB [3:0] $end
+$var wire 2 = readA [1:0] $end
+$var wire 2 > readB [1:0] $end
+$var wire 4 ? writeData [3:0] $end
+$var wire 2 @ writeReg [1:0] $end
+$var wire 1 + write_enable $end
+$upscope $end
+$upscope $end
+$scope module imem $end
+$var wire 8 A instruction [7:0] $end
+$var wire 8 B pc [7:0] $end
+$upscope $end
+$scope module pc_reg $end
+$var wire 1 $ clk $end
+$var wire 8 C next_pc [7:0] $end
+$var wire 1 % reset $end
+$var reg 8 D pc [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 D
+b1 C
+b0 B
+b110 A
+b10 @
+b1000 ?
+b1 >
+b0 =
+b101 <
+b11 ;
+b1000 :
+b11 9
+b101 8
+b0 7
+b0 6
+b0 5
+b0 4
+b1000 3
+b110 2
+b0 1
+b11 0
+b101 /
+b0 .
+b1 -
+b10 ,
+1+
+b1000 *
+b1000 )
+b110 (
+b1 '
+b0 &
+1%
+0$
+b1000 #
+b110 "
+b0 !
+$end
+#5000
+1$
+#10000
+0$
+#12000
+0%
+#15000
+b1011 #
+b1011 )
+b1011 *
+b1011 3
+b1011 :
+b1011 ?
+b1000 /
+b1000 8
+b1000 <
+b1 4
+b1 6
+b1 7
+1+
+b11 ,
+b11 @
+b10 -
+b10 >
+b1 1
+b1 5
+b1001011 "
+b1001011 (
+b1001011 2
+b1001011 A
+b10 '
+b10 C
+b1 !
+b1 &
+b1 B
+b1 D
+1$
+#20000
+0$
+#25000
+b0 #
+b0 )
+b0 *
+b0 3
+b0 :
+b0 ?
+b101 0
+b101 9
+b101 ;
+b10 4
+b10 6
+b10 7
+1+
+b1 ,
+b1 @
+b1 .
+b1 =
+b10 1
+b10 5
+b10011001 "
+b10011001 (
+b10011001 2
+b10011001 A
+b11 '
+b11 C
+b10 !
+b10 &
+b10 B
+b10 D
+1$
+#30000
+0$
+#35000
+b110 #
+b110 )
+b110 *
+b110 3
+b110 :
+b110 ?
+b11 /
+b11 8
+b11 <
+b0 4
+b0 6
+b0 7
+0+
+b0 ,
+b0 @
+b0 -
+b0 >
+b0 .
+b0 =
+b11 1
+b11 5
+b11000000 "
+b11000000 (
+b11000000 2
+b11000000 A
+b11 0
+b11 9
+b11 ;
+b100 '
+b100 C
+b11 !
+b11 &
+b11 B
+b11 D
+1$
+#40000
+0$
+#45000
+bx #
+bx )
+bx *
+bx 3
+bx :
+bx ?
+bx /
+bx 8
+bx <
+bx 0
+bx 9
+bx ;
+bx ,
+bx @
+bx -
+bx >
+bx .
+bx =
+bx 1
+bx 5
+bx "
+bx (
+bx 2
+bx A
+b101 '
+b101 C
+b100 !
+b100 &
+b100 B
+b100 D
+1$
+#50000
+0$
+#55000
+b110 '
+b110 C
+b101 !
+b101 &
+b101 B
+b101 D
+1$
+#60000
+0$
+#65000
+b111 '
+b111 C
+b110 !
+b110 &
+b110 B
+b110 D
+1$
+#70000
+0$
+#75000
+b1000 '
+b1000 C
+b111 !
+b111 &
+b111 B
+b111 D
+1$
+#80000
+0$
+#85000
+b1001 '
+b1001 C
+b1000 !
+b1000 &
+b1000 B
+b1000 D
+1$
+#90000
+0$
+#95000
+b1010 '
+b1010 C
+b1001 !
+b1001 &
+b1001 B
+b1001 D
+1$
+#100000
+0$
+#105000
+b1011 '
+b1011 C
+b1010 !
+b1010 &
+b1010 B
+b1010 D
+1$
+#110000
+0$
+#112000
